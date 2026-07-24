@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "iknowur MVP - encrypted prediction party game",
+  "license": "MIT",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
